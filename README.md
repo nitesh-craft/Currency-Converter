@@ -11,8 +11,6 @@ A modern, responsive, and fully functional currency converter web app built usin
 - 🏳️ **Flag Integration** — Country flags update dynamically
 - 📅 **Timestamp Display** — Shows when rates were last updated
 - 📱 **Responsive Design** — Works seamlessly on mobile and desktop
-- ⚙️ **Animated Transitions** — Smooth UX for swaps and updates
-- 📦 **PWA Support** — Installable on Android with offline access
 
 ---
 
@@ -21,9 +19,6 @@ A modern, responsive, and fully functional currency converter web app built usin
 - **HTML5** — Semantic structure
 - **CSS3** — Flexbox layout, custom styling, responsive design
 - **JavaScript (ES6+)** — DOM manipulation, Fetch API, async/await
-- **Service Worker** — Offline caching for PWA functionality
-- **Manifest.json** — App metadata for installability
-
 ---
 
 ## 📲 How to Use
