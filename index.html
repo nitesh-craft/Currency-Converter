@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!-- This declares the document type as HTML5 -->
+<html lang="en">
+  <head>
+    <!-- Basic metadata and settings for the browser -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Currency Converter</title>
+
+    <!-- Link to external CSS file for styling -->
+    <link href="styles.css" rel="stylesheet" />
+
+    <!-- Font Awesome for icons (like the swap arrow) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+
+  <body>
+    <!-- Main wrapper to hold all content -->
+    <main class="wrapper">
+      <!-- Container for the converter UI -->
+      <div class="container">
+        <!-- Heading of the app -->
+        <h2>Currency Converter</h2>
+
+        <!-- Form where user inputs amount and selects currencies -->
+        <form>
+          <!-- Input field for amount -->
+          <div class="amount">
+            <p>Enter Amount</p>
+            <input value="1" type="text" />
+          </div>
+
+          <!-- Currency selection section -->
+          <div class="dropdown">
+            <!-- From currency selector -->
+            <div class="from">
+              <p>From</p>
+              <div class="select-container">
+                <!-- Flag image for selected currency -->
+                <img src="https://flagsapi.com/US/flat/64.png" />
+                <!-- Dropdown for selecting currency -->
+                <select name="from"></select>
+              </div>
+            </div>
+
+            <!-- Swap button to switch currencies -->
+            <i class="fa-solid fa-arrow-right-arrow-left" id="swap-btn"></i>
+
+            <!-- To currency selector -->
+            <div class="to">
+              <p>To</p>
+              <div class="select-container">
+                <img src="https://flagsapi.com/IN/flat/64.png" />
+                <select name="to"></select>
+              </div>
+            </div>
+          </div>
+
+          <!-- Message area to show conversion result -->
+          <div class="msg">1USD = 80INR</div>
+
+          <!-- Timestamp showing when rates were last updated -->
+          <p class="timestamp">Rates updated: --</p>
+
+          <!-- Button to trigger exchange rate fetch -->
+          <div class="result">
+            <button>Get Exchange Rate</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- JavaScript files for logic and functionality -->
+      <script src="codes.js"></script>
+      <script src="script.js"></script>
+
+      <!-- Footer with credits -->
+      <footer class="footer">
+        <p>
+          Powered by
+          <a href="https://github.com/fawazahmed0/currency-api" target="_blank">
+            Fawaz Ahmed Currency API
+          </a>
+        </p>
+        <p>Built by Nitesh 💻</p>
+      </footer>
+    </main>
+  </body>
+</html>
